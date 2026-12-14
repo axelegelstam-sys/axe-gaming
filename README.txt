@@ -1,0 +1,2 @@
+AXE Games
+Packa upp ZIP-filen och öppna index.html i webbläsaren. Alla sex spel är lokala och behöver ingen server. För publicering: skapa ett offentligt GitHub-repository, ladda upp index.html, style.css och script.js till roten. Settings > Pages > Deploy from a branch > main / (root) > Save. Favoriter sparas lokalt i webbläsaren. Tre i rad är för två lokala spelare. Ingen inloggning eller extern speldatabas ingår.
